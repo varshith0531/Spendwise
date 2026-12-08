@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+server/data/*.sqlite
+server/data/*.sqlite-shm
+server/data/*.sqlite-wal
+.env*
+!.env.example
+.DS_Store
